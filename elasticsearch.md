@@ -1,3 +1,9 @@
+- 列出所有的索引
+
+
+curl -XGET 'localhost:9200/_cat/indices?v&pretty'
+
+
 ```
 GET /_search    //所有索引，所有type下的所有数据都搜索出来
 {
