@@ -1,0 +1,6 @@
+- 某端口连接不上
+    - 关闭 selinux
+        - vi /etc/selinux/config  disable
+    -  关闭防火墙 
+        - stop firewalld.service  
+        - service iptables stop 
