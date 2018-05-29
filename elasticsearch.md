@@ -1,8 +1,18 @@
+## 约定
+elasticsearch 有两种模式 
+一种是curl
+一种是sdk ，sdk以python版本为主
+es = Elasticsearch(hosts="xxx") 
+curl
+
 - 列出所有的索引
 
-
+```
 curl -XGET 'localhost:9200/_cat/indices?v&pretty'
 
+indexs = es.indices.get_alias()
+
+```
 
 ```
 GET /_search    //所有索引，所有type下的所有数据都搜索出来
