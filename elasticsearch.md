@@ -1,0 +1,51 @@
+```
+GET /_search    //所有索引，所有type下的所有数据都搜索出来
+{
+  "query": {
+    "match_all": {}
+  }
+}
+GET /test_index/_search    //指定一个index，搜索其下所有type的数据
+{
+  "query": {
+    "match_all": {}
+  }
+}
+GET /test_index,test_index2/_search    //同时搜索两个index下的数据
+{
+  "query": {
+    "match_all": {}
+  }
+}
+GET /*1,*2/_search    //按照通配符去匹配多个索引
+{
+  "query": {
+    "match_all": {}
+  }
+}
+GET /test_index/test_type/_search    //搜索一个index下指定的type的数据
+{
+  "query": {
+    "match_all": {}
+  }
+}
+GET /test_index/test_type,test_type2/_search    //可以搜索一个index下多个type的数据
+{
+  "query": {
+    "match_all": {}
+  }
+}
+GET /test_index,test_index2/test_type,test_type2/_search    //搜索多个index下的多个type的数据
+{
+  "query": {
+    "match_all": {}
+  }
+}
+GET /_all/test_type,test_type2/_search    //可以代表搜索所有index下的指定type的数据
+{
+  "query": {
+    "match_all": {}
+  }
+}
+
+```
