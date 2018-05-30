@@ -5,7 +5,7 @@ elasticsearch 有两种模式
 es = Elasticsearch(hosts="xxx") 
 curl
 
-- 列出所有的索引
+## 列出所有的索引
 
 ```
 curl -XGET 'localhost:9200/_cat/indices?v&pretty'
@@ -13,6 +13,32 @@ curl -XGET 'localhost:9200/_cat/indices?v&pretty'
 indexs = es.indices.get_alias()
 
 ```
+
+##  多重聚合
+```
+GET /result_content/_search
+{
+  "size": 0,
+  "aggs": {
+    "hosts": {
+      "terms": {
+        "field": "host"
+      },
+      "aggs": {
+        "signature_id": {
+          "terms": {
+            "field": "signature_id"
+          }
+        }
+      }
+    }
+  }
+}
+
+```
+
+
+
 
 ```
 GET /_search    //所有索引，所有type下的所有数据都搜索出来
