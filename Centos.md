@@ -2,5 +2,5 @@
     - 关闭 selinux
         - vi /etc/selinux/config  disable
     -  关闭防火墙 
-        - systemctl firewalld.service stop
+        - systemctl stop firewalld
         - service iptables stop 
