@@ -30,6 +30,20 @@ GET /_search
 
 ##  多重聚合
 ```
+#对聚合前的数据要先 map一下
+PUT result_content/_mapping/result_content
+{
+  "properties": {
+    "host": { 
+      "type":     "text",
+      "fielddata": true
+    }
+  }
+}
+
+
+
+
 GET /result_content/_search
 {
   "size": 0,
