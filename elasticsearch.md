@@ -14,6 +14,20 @@ indexs = es.indices.get_alias()
 
 ```
 
+## 模糊查询
+
+```
+GET /_search
+{
+    "query": {
+        "query_string" : {
+            "default_field" : "content",
+            "query" : "this AND that OR thus"
+        }
+    }
+}
+```
+
 ##  多重聚合
 ```
 GET /result_content/_search
