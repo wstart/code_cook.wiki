@@ -7,7 +7,7 @@ python get-pip.py
 ```
 ## mysql
 
-##pyldap
+## pyldap
 
 pip ldap 的时候一直报错 
 error: command 'clang' failed with exit status 1 
