@@ -1,3 +1,7 @@
+- 开发工具包 
+```
+yum groupinstall 'Development Tools'
+```
 - python 3.6 
 ```
 wget https://sec.ly.com/mirror/Python-3.6.5.tar.xz && tar xvf Python-3.6.5.tar.xz && cd Python-3.6.5 && ./configure && make -j $(nproc) && make install
